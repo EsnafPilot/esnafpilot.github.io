@@ -55,11 +55,11 @@ FOOT = """</div></main>
 """
 
 CTA = """<section class="cta">
-  <h2>Yayın gününden haberdar ol</h2>
-  <p>Yeni yazılar, ipuçları ve lansman duyuruları Instagram'da.</p>
+  <h2>EsnafPilot Google Play'de yayında</h2>
+  <p>Gelir-gider, ürün, müşteri ve rapor takibi ücretsiz planda da var. iPhone sürümü yakında.</p>
   <div class="cta-row">
-    <a class="btn" href="https://www.instagram.com/esnafpilotcom/" rel="noopener">Instagram'da takip et</a>
-    <a class="btn ghost" href="/">EsnafPilot'u tanı</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.esnafpilot.app" rel="noopener">Google Play'den indir</a>
+    <a class="btn ghost" href="https://www.instagram.com/esnafpilotcom/" rel="noopener">Instagram'da takip et</a>
   </div>
 </section>
 """
