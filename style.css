@@ -135,3 +135,7 @@ a.store{text-decoration:none}
 .store.gp{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .store.gp small{color:var(--bg);opacity:.75}
 .cta .qr{display:block;width:160px;height:160px;margin:0 auto 20px;background:#fff;border-radius:14px;padding:8px}
+.qr-pair{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin:0 0 20px}
+.qr-pair figure{margin:0;text-align:center}
+.qr-pair figcaption{font-size:14px;opacity:.9;margin-top:8px}
+.qr-pair .qr{margin:0 auto}
