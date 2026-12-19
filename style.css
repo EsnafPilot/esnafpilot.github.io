@@ -139,3 +139,6 @@ a.store{text-decoration:none}
 .qr-pair figure{margin:0;text-align:center}
 .qr-pair figcaption{font-size:14px;opacity:.9;margin-top:8px}
 .qr-pair .qr{margin:0 auto}
+
+.top nav a.lang{border:1px solid var(--line);border-radius:999px;padding:1px 10px;font-size:12px;letter-spacing:.04em;color:var(--accent)}
+.top nav a.lang:hover{background:var(--accent-soft)}
