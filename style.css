@@ -140,5 +140,8 @@ a.store{text-decoration:none}
 .qr-pair figcaption{font-size:14px;opacity:.9;margin-top:8px}
 .qr-pair .qr{margin:0 auto}
 
-.top nav a.lang{border:1px solid var(--line);border-radius:999px;padding:1px 10px;font-size:12px;letter-spacing:.04em;color:var(--accent)}
-.top nav a.lang:hover{background:var(--accent-soft)}
+.langsw{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:12px;font-weight:700;letter-spacing:.04em;line-height:1}
+.langsw>*{padding:6px 10px}
+.langsw a{color:var(--muted);text-decoration:none}
+.langsw a:hover{color:var(--accent);background:var(--accent-soft)}
+.langsw [aria-current]{background:var(--accent);color:#fff}
