@@ -1,0 +1,85 @@
+href="/blog/ => href="/en/blog/
+<a class="brand" href="/"> => <a class="brand" href="/en/">
+<span aria-current="true">TR</span><a href="/en/" hreflang="en" lang="en">EN</a> => <a href="/" hreflang="tr" lang="tr">TR</a><span aria-current="true">EN</span>
+aria-label="Ana menü" => aria-label="Main menu"
+aria-label="Dil" => aria-label="Language"
+#ozellikler">Nasıl çalışır => #features">How it works
+id="ozellikler" => id="features"
+#ai">Yapay zekâ => #ai">AI
+#fiyatlar">Fiyatlar => #pricing">Pricing
+id="fiyatlar" => id="pricing"
+#sss">Sorular => #faq">FAQ
+id="sss" => id="faq"
+href="#indir">İndir => href="#download">Download
+id="indir" => id="download"
+id="ekranlar" => id="screens"
+İşletmeni cebinden yönet => Run your business from your pocket
+Gelir, gider, ürün ve müşteri takibi tek uygulamada. Ürün açıklamanı ve görselini de yapay zekâ hazırlasın. => Income, expenses, products and customers in one app. Let AI prepare your product descriptions and images too.
+Google Play’den indir => Get it on Google Play
+App Store’dan indir => Download on the App Store
+Ücretsiz başla. Temel özellikler her zaman ücretsiz. => Start for free. Core features are always free. Currently available in Turkey.
+Kepengi açılan bir dükkân ve önünde EsnafPilot anasayfasını gösteren telefon => A shop with its shutter opening and a phone in front showing the EsnafPilot home screen
+Senin dükkânın => Your shop
+">Satış<b => ">Sale<b
++1.450 ₺</b> => +1,450 ₺</b>
+">Kapıda kargo<b => ">Courier<b
+Bir günün hesabı, kepenk inmeden hazır => The day’s books, done before you close
+Her satışı ve gideri olduğu an yaz. Akşam sayacak, hatırlayacak bir şey kalmasın. Saate dokun, kasayı izle. => Log every sale and expense as it happens, so there is nothing left to count or remember in the evening. Tap a time and watch the till.
+<span id="clk">Gün sonu</span><span>Örnek gün => <span id="clk">End of day</span><span>Sample day
+2.650 ₺ => 2,650 ₺
+<span>Gelir</span> => <span>Income</span>
+<span>Gider</span> => <span>Costs</span>
+3.750 ₺ => 3,750 ₺
+1.100 ₺ => 1,100 ₺
+Raporlar’da bu haftayı, bu ayı, son 3 ayı ya da seçtiğin tarihleri aynı netlikte görürsün. => In Reports you see this week, this month, the last 3 months or any dates you choose just as clearly.
+Vitrinini yapay zekâ hazırlasın => Let AI dress your shop window
+Fotoğrafı telefonla çek, ürünü birkaç kelimeyle anlat. Metin ve görsel paylaşmaya hazır gelsin. => Take the photo with your phone and describe the product in a few words. Your text and image come back ready to share.
+<h3>Ürün görseli</h3><p>Çizgiyi kaydır: aynı çanta, yeni fotoğraf. => <h3>Product image</h3><p>Drag the line: same bag, new photo.
+>Önce</span> => >Before</span>
+>Sonra</span> => >After</span>
+Önce ve sonra karşılaştırması => Before and after comparison
+Örnek çizim. Plus’ta ayda 30, Pro’da ayda 60 görsel. => Sample drawing. 30 images per month on Plus, 60 on Pro.
+<h3>Satış metni</h3><p>Nerede satıyorsan ona göre yazar. => <h3>Sales copy</h3><p>Written for the place you sell.
+<small>Ürününü anlat</small>El yapımı deri çanta, taba, orta boy, mıknatıslı kilit => <small>Describe your product</small>Handmade leather bag, tan, medium size, magnetic clasp
+Hazırlanan metin => Generated text
+Örnek metin. Ücretsiz planda 1 deneme, Plus’ta ayda 200, Pro’da ayda 500 metin. => Sample text. 1 trial on Free, 200 texts per month on Plus, 500 on Pro.
+<h2>İşinin tamamı bu ekranlarda</h2> => <h2>Your whole business on these screens</h2><p class="sub">The app interface is in Turkish and is being translated into English.</p>
+Önceki ekran => Previous screen
+Sonraki ekran => Next screen
+Uygulama ekranları => App screens
+Satış yapan herkesin cebinde => For everyone who sells
+Mahalle esnafı</h3><p>Kasa, gider ve müşteri kayıtları tek yerde. => Neighborhood shops</h3><p>Cash, expenses and customer records in one place.
+Butikler</h3><p>Ürün, fiyat ve stok bilgisi fotoğrafıyla birlikte. => Boutiques</h3><p>Products, prices and stock, together with their photos.
+Pazaryeri satıcıları</h3><p>Trendyol ve Hepsiburada için hazır açıklamalar. => Marketplace sellers</h3><p>Descriptions ready for Trendyol and Hepsiburada.
+Instagram’dan satanlar</h3><p>Paylaşıma hazır görsel ve gönderi metni. => Instagram sellers</h3><p>Images and captions ready to post.
+Ücretsiz başla, büyüdükçe seç => Start free, upgrade as you grow
+Temel işletme özellikleri her planda var. Yapay zekâ hakların her ay yenilenir. => Core business features are in every plan. Your AI allowance renews every month.
+>Aylık</button> => >Monthly</button>
+>Yıllık, 2 ay bedava</button> => >Yearly, 2 months free</button>
+Abonelikler App Store ve Google Play üzerinden satın alınır ve yönetilir. Geçerli fiyat, satın alma anında mağazada gösterilen fiyattır. => Prices are shown in Turkish lira (₺). Subscriptions are purchased and managed through the App Store and Google Play, and the price shown in the store at the time of purchase applies.
+Esnafın hesap defteri: blog => From the shopkeeper’s notebook: our blog
+Ürün fiyatı nasıl belirlenir? => How do you set a product price?
+3 al 2 öde mi, %20 indirim mi? => Buy 3 pay for 2, or 20% off?
+Gün sonu kasa sayımı nasıl yapılır? => How do you do an end-of-day cash count?
+Tüm yazıları oku => Read all articles
+Sık sorulan sorular => Frequently asked questions
+Bugünün ilk satışını yaz => Log today’s first sale
+QR kodu kameranla okut ya da mağazanı seç. Android ve iPhone’da ücretsiz başla. => Scan the QR code with your camera or pick your store. Start for free on Android and iPhone.
+Google Play QR kodu => Google Play QR code
+App Store QR kodu => App Store QR code
+href="/gizlilik">Gizlilik Politikası => href="/en/privacy">Privacy Policy
+href="/kosullar">Kullanım Koşulları => href="/en/terms">Terms of Use
+href="/hesap-sil">Hesap Silme => href="/en/delete-account">Delete Account
+toLocaleString('tr-TR') => toLocaleString('en-US')
+'Sabah satışları' => 'Morning sales'
+'Toptancıya nakit' => 'Cash to wholesaler'
+'Kapıda kargo' => 'Courier'
+'Öğleden sonra satışları' => 'Afternoon sales'
+'Elektrik faturası' => 'Electricity bill'
+'Gün sonu, kalan' => 'End of day, left over'
+'Saat '+D[i][0]+', kalan' => 'At '+D[i][0]+', left over'
+'El Yapımı Deri Çanta, Taba, Orta Boy\n\nGünlük kullanım için tasarlanan el yapımı deri çanta. Orta boy iç hacmi telefon, cüzdan ve ajandanı rahatça taşır. Mıknatıslı kilidi tek elle açılır. Taba rengi her kombine uyar.' => 'Handmade Leather Bag, Tan, Medium\n\nA handmade leather bag designed for every day. The medium size easily holds your phone, wallet and planner. The magnetic clasp opens with one hand, and tan goes with every outfit.'
+'Her gün elin ona gidecek.\n\nEl yapımı, taba rengi, tam kararında bir boy. Mıknatıslı kilidiyle açması da kapaması da kolay.\n\nSipariş için mesaj at.\n#elyapımı #dericanta #taba' => 'The one you will reach for every day.\n\nHandmade, tan and just the right size, with an easy magnetic clasp.\n\nSend us a message to order.\n#handmade #leatherbag #tan'
+'Bir çanta, her kombin.\n\nEl yapımı deri, taba rengi, mıknatıslı kilit. Yeni çantanı bugün seç.' => 'One bag, every outfit.\n\nHandmade leather, tan, magnetic clasp. Choose your new bag today.'
+Pazaryeri => Marketplace
+'Reklam' => 'Ad'

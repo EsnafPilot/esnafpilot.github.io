@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>EsnafPilot · İşletmeni cebinden yönet</title>
 <meta name="description" content="Esnaflar, e-ticaret ve sosyal medya satıcıları için gelir-gider takibi, ürün ve müşteri yönetimi ile yapay zeka destekli ürün açıklaması ve görsel üretimi.">
 <meta name="theme-color" content="#4F46E5">
@@ -10,137 +10,232 @@
 <meta property="og:description" content="Gelir-gider, ürün ve müşteri takibi + yapay zeka ile ürün açıklaması ve görsel. Google Play ve App Store'da yayında.">
 <meta property="og:image" content="https://esnafpilot.com/logo.png">
 <meta property="og:url" content="https://esnafpilot.com/">
+<link rel="canonical" href="https://esnafpilot.com/">
 <link rel="alternate" hreflang="tr" href="https://esnafpilot.com/">
 <link rel="alternate" hreflang="en" href="https://esnafpilot.com/en/">
 <link rel="alternate" hreflang="x-default" href="https://esnafpilot.com/">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
-<link rel="stylesheet" href="/style.css">
+<link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/manrope-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Manrope;font-weight:200 800;font-display:swap;src:url(/fonts/manrope-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Manrope;font-weight:200 800;font-display:swap;src:url(/fonts/manrope-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C4}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0D0F1F);--ink:light-dark(#0F172A,#F1F3FC);--mut:light-dark(#4B5670,#A9B0CC);--line:light-dark(#DDE0EE,#2A2E4C);--card:light-dark(#fff,#171A30);--tint:light-dark(#ECEBFD,#1B1A44);--ind:#4F46E5;--deep:#2E27A6;--link:light-dark(#4338CA,#A9A4FF);--sun:#FFC93C;--up:light-dark(#047857,#34D399);--dn:light-dark(#C81E3A,#FB8296)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 Manrope,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--link)}h1,h2,h3,p,figure,ul{margin:0;padding:0}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.band{padding-block:clamp(64px,8vw,120px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1200px;margin-inline:auto}
+h2{font-size:clamp(32px,4.4vw,52px);line-height:1.06;letter-spacing:-.035em;font-weight:800;text-wrap:balance;max-width:17ch}
+.sub{color:var(--mut);font-size:18px;max-width:54ch;margin-top:16px}
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--ind);color:#fff}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ind);z-index:21}
+header .in{display:flex;align-items:center;gap:28px;min-height:72px}
+header.band{padding-block:0}
+header a{color:#fff;text-decoration:none}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px;letter-spacing:-.03em;margin-right:auto}
+.brand i{width:38px;height:38px;border-radius:11px;background:#fff;display:grid;place-items:center}.brand img{width:28px}
+nav.main{display:flex;gap:26px;font-size:15px;font-weight:700}nav.main a{padding-block:12px;background:linear-gradient(#fff,#fff) 0 calc(100% - 9px)/0 2px no-repeat;transition:background-size .25s}nav.main a:hover{background-size:100% 2px}
+.lang{display:flex;font-size:14px;font-weight:800;border-radius:99px;background:var(--deep)}.lang>*{padding:9px 13px;border-radius:99px;line-height:1.2}.lang span{background:#fff;color:var(--deep)}
+.get{background:var(--sun);color:#1B1505!important;font-weight:800;font-size:15px;padding:11px 20px;border-radius:12px}
+@media(max-width:860px){nav.main{display:none}header .in{gap:12px}}
+@media(max-width:400px){.lang>*{padding:8px 10px}.get{padding:10px 14px}.brand{font-size:18px}.brand i{width:32px;height:32px}}
+/* hero */
+.hero{background:var(--ind);color:#fff;padding-block:clamp(28px,4vw,56px) 0;position:relative;overflow:clip}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:clamp(46px,7vw,92px);background:var(--deep)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(20px,4vw,56px);align-items:end;position:relative;z-index:1}
+.hero .txt{align-self:center;padding-bottom:clamp(80px,9vw,130px)}
+h1{font-size:clamp(42px,6vw,76px);line-height:1;letter-spacing:-.045em;font-weight:800;text-wrap:balance}
+.hero p{font-size:clamp(17px,1.5vw,20px);line-height:1.55;max-width:44ch;margin-top:22px;color:#E9E8FF}
+.stores{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.st{display:flex;align-items:center;min-height:56px;padding:0 24px;border-radius:14px;font-weight:800;font-size:17px;text-decoration:none;background:#fff;color:#1E1A78;transition:transform .2s}.st.b{background:var(--deep);color:#fff}.st:hover{transform:translateY(-3px)}
+.hero small{display:block;margin-top:16px;font-size:15px;color:#D9D7FF}
+.scene{position:relative;padding-bottom:clamp(18px,2.6vw,36px)}.scene svg{display:block;width:100%;height:auto;overflow:visible}
+.ph{background:#0B1022;border-radius:12.5% / 6.4%;padding:1.6%;box-shadow:0 0 0 1px #3A4166 inset}.ph img{width:100%;border-radius:11% / 5.6%}
+.scene .ph{position:absolute;width:33%;right:7%;bottom:0;animation:rise 1s 1s cubic-bezier(.2,.9,.25,1.12) backwards}
+.chip{position:absolute;background:#fff;color:#0F172A;border-radius:14px;padding:10px 16px;font-weight:800;font-size:clamp(13px,1.25vw,17px);line-height:1.25;border-bottom:4px solid #D5D3F5;font-variant-numeric:tabular-nums}
+.chip b{display:block;font-size:1.35em;letter-spacing:-.03em}.chip .g{color:#047857}.chip .r{color:#C81E3A}
+.c1{left:4%;bottom:33%;animation:slip .6s 1.7s cubic-bezier(.2,.9,.3,1.3) backwards}.c2{left:18%;bottom:13%;animation:slip .6s 2.1s cubic-bezier(.2,.9,.3,1.3) backwards}
+#shut{animation:roll 1.5s .25s cubic-bezier(.6,0,.2,1) both}#sun{transform-box:fill-box;transform-origin:50% 0;animation:swing 4s ease-in-out infinite alternate}
+@keyframes roll{from{transform:translateY(0)}to{transform:translateY(-268px)}}
+@keyframes rise{from{transform:translateY(60%)}}@keyframes slip{from{transform:translateX(-60px) scale(.6);opacity:0}}@keyframes swing{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@media(max-width:860px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:0}.scene{max-width:600px;width:100%;margin-inline:auto}}
+/* day */
+.day .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,90px);align-items:start}
+.hrs{display:grid;margin-top:34px}
+.hrs button{all:unset;cursor:pointer;display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:58px;border-top:1px solid var(--line);font-size:17px;font-weight:700;color:var(--mut);transition:color .2s,padding .25s}
+.hrs button:last-child{border-bottom:1px solid var(--line)}.hrs button:focus-visible{outline:3px solid var(--ind)}
+.hrs time{font-variant-numeric:tabular-nums}.hrs b{font-variant-numeric:tabular-nums;font-weight:800;opacity:.55}
+.hrs .on{color:var(--ink)}.hrs .on b{opacity:1}.hrs .now{padding-inline:14px;background:var(--tint)}.pos{color:var(--up)}.neg{color:var(--dn)}
+.till{background:#1E1A78;color:#fff;border-radius:28px;padding:clamp(24px,3.4vw,44px)}
+.till .t{display:flex;justify-content:space-between;gap:12px;font-weight:700;color:#CFCDFB}
+.till .net{font-size:clamp(58px,9vw,124px);font-weight:800;letter-spacing:-.06em;line-height:1;margin-block:14px 30px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{display:grid;grid-template-columns:64px minmax(0,1fr) 96px;gap:12px;align-items:center;font-weight:700;margin-top:14px;font-variant-numeric:tabular-nums}.bar span:last-child{text-align:right}
+.bar div{height:34px;background:#2F2A9B;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;width:100%;transform-origin:0 50%;transition:transform .6s cubic-bezier(.2,.8,.2,1);border-radius:9px}
+.till p{margin-top:26px;color:#CFCDFB;font-size:16px}
+/* ai */
+.ai{background:var(--tint)}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:48px}
+.box{background:var(--card);border-radius:28px;padding:clamp(20px,2.6vw,34px);display:flex;flex-direction:column}
+.box h3{font-size:27px;letter-spacing:-.03em;line-height:1.15;font-weight:800}.box>p{color:var(--mut);margin-top:8px;margin-bottom:22px}
+.ba{position:relative;aspect-ratio:1/1;border-radius:20px;overflow:hidden;--x:50%;margin-top:auto}.ba>div{position:absolute;inset:0}.ba img{width:100%;height:100%;display:block}
+.ba .old{clip-path:inset(0 calc(100% - var(--x)) 0 0)}.ba .ln{left:var(--x);right:auto;width:4px;margin-left:-2px;background:#fff}.ba .ln::after{content:"";position:absolute;top:50%;left:-22px;width:48px;height:48px;margin-top:-24px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%234F46E5' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 16l-8 8 8 8M30 16l8 8-8 8'/%3E%3C/svg%3E")}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}.ba:focus-within{outline:3px solid var(--ind);outline-offset:3px}
+.ba span{position:absolute;bottom:16px;background:#0F172A;color:#fff;font-size:15px;font-weight:800;padding:6px 14px;border-radius:99px;pointer-events:none}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}.tabs button{font:inherit;font-weight:800;font-size:16px;min-height:44px;padding:0 18px;border-radius:12px;border:2px solid var(--line);background:none;color:var(--ink);cursor:pointer}.tabs [aria-pressed=true]{background:var(--ind);border-color:var(--ind);color:#fff}
+.ask{border:2px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:16px}.ask small,.ans small{display:block;color:var(--mut);font-size:14px;font-weight:700}
+.ans{background:var(--tint);border-radius:16px;padding:18px 20px;margin-top:16px;flex:1;min-height:270px}.ans p{margin-top:6px;white-space:pre-line;font-size:18px}
+.quota{margin-top:20px;font-size:15px;color:var(--mut)}
+/* shots */
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}.ar{display:flex;gap:10px}.ar button{width:52px;height:52px;border-radius:50%;border:2px solid var(--line);background:none;color:var(--ink);cursor:pointer;display:grid;place-items:center}.ar button:hover{background:var(--ind);border-color:var(--ind);color:#fff}
+.rail{display:flex;gap:clamp(18px,2.4vw,34px);overflow-x:auto;scroll-snap-type:x mandatory;margin-top:44px;padding-bottom:18px;scrollbar-width:thin}
+.rail figure{flex:0 0 clamp(210px,23vw,270px);scroll-snap-align:start}.rail figcaption{margin-top:16px;font-weight:800;font-size:19px;letter-spacing:-.02em}.rail figcaption span{display:block;font-weight:500;font-size:16px;letter-spacing:0;color:var(--mut);line-height:1.45}
+/* who */
+.who{background:var(--sun);color:#1B1505;padding-top:0}
+.awn{height:46px;background:repeating-linear-gradient(90deg,var(--ind) 0 60px,#fff 60px 120px);-webkit-mask:radial-gradient(circle at 30px 16px,#000 30px,transparent 30.5px) 0 0/60px 46px,linear-gradient(#000,#000) 0 0/100% 16px no-repeat;mask:radial-gradient(circle at 30px 16px,#000 30px,transparent 30.5px) 0 0/60px 46px,linear-gradient(#000,#000) 0 0/100% 16px no-repeat;margin-inline:calc(-1*max(5vw,16px));margin-bottom:clamp(56px,7vw,96px)}
+.ppl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:44px}.ppl h3{font-size:22px;letter-spacing:-.03em;line-height:1.2;font-weight:800;margin-bottom:8px}.ppl svg{width:76px;height:76px;margin-bottom:16px;display:block}
+/* price */
+.sw{display:inline-flex;background:var(--tint);border-radius:14px;padding:5px;margin-top:28px}.sw button{font:inherit;font-weight:800;font-size:16px;min-height:44px;padding:0 20px;border:0;border-radius:10px;background:none;color:var(--ink);cursor:pointer}.sw [aria-pressed=true]{background:var(--ind);color:#fff}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px;border:2px solid var(--line);border-radius:28px;overflow:hidden}
+.plan{padding:clamp(24px,3vw,40px)}.plan+.plan{border-left:2px solid var(--line)}.plan h3{font-size:22px;font-weight:800}.plan .pr{font-size:clamp(42px,4.8vw,62px);font-weight:800;letter-spacing:-.05em;line-height:1.1;margin-top:10px;font-variant-numeric:tabular-nums;white-space:nowrap}.plan .pe{color:var(--mut);font-size:16px}
+.plan ul{list-style:none;margin-top:24px;display:grid;gap:12px}.plan li{display:flex;gap:10px;line-height:1.4}.plan li svg{flex:none;width:20px;height:20px;margin-top:2px}
+.pro{background:var(--ind);color:#fff;border-color:var(--ind)!important}.pro .pe{color:#DEDCFF}
+.note{color:var(--mut);font-size:15px;margin-top:18px;max-width:80ch}
+/* blog */
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:44px}.posts a{color:var(--ink);text-decoration:none;font-weight:800;font-size:20px;line-height:1.3;letter-spacing:-.02em}.posts .cv{border-radius:20px;overflow:hidden;aspect-ratio:4/5;margin-bottom:16px;background:var(--tint)}.posts img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.posts a:hover img{transform:scale(1.04)}
+.more{display:inline-flex;align-items:center;min-height:48px;font-weight:800;margin-top:24px}
+/* faq */
+.faq{border-top:0;padding-top:0}.faq .in{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,80px)}
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}summary{cursor:pointer;list-style:none;font-weight:800;font-size:20px;letter-spacing:-.02em;padding:20px 44px 20px 0;position:relative;line-height:1.3}summary::-webkit-details-marker{display:none}
+summary::before,summary::after{content:"";position:absolute;right:6px;top:50%;width:18px;height:3px;border-radius:2px;background:var(--link);transition:transform .25s}summary::after{transform:rotate(90deg)}[open] summary::after{transform:none}
+details p{color:var(--mut);padding-bottom:22px;max-width:62ch}
+/* end */
+.end{background:var(--ind);color:#fff;position:relative;overflow:clip;padding-bottom:0}
+.end .in{display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:clamp(32px,6vw,90px);align-items:center;padding-bottom:clamp(64px,8vw,110px)}.end h2{font-size:clamp(38px,5.6vw,72px);max-width:12ch}.end .sub{color:#E9E8FF}
+.qrs{display:flex;gap:18px}.qrs figure{background:#fff;color:#0F172A;border-radius:22px;padding:14px;text-align:center;font-weight:800;font-size:16px}.qrs img{width:clamp(120px,14vw,176px);margin-bottom:8px}
+footer{background:var(--deep);color:#fff;font-size:15px}footer.band{padding-block:30px}footer .in{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}footer a{color:#fff;text-decoration:none;padding-block:10px}footer a:hover{text-decoration:underline}footer span{margin-right:auto;font-weight:800}
+@media(max-width:860px){.day .in,.duo,.faq .in,.end .in{grid-template-columns:minmax(0,1fr)}.ppl{grid-template-columns:repeat(2,minmax(0,1fr))}.plans{grid-template-columns:minmax(0,1fr)}.plan+.plan{border-left:0;border-top:2px solid var(--line)}.posts{grid-template-columns:minmax(0,1fr)}.posts a{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;align-items:center;font-size:18px}.posts .cv{margin:0;border-radius:14px}}
+@supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){.duo .box,.ppl>div,.plans,.posts a,.rail figure,.till{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 70%}@keyframes up{from{transform:translateY(70px)}}}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}html{scroll-behavior:auto}}
+.box>.quota{margin-block:20px 0}
+@media(max-width:480px){.stores{gap:10px}.st{flex:1 1 0;justify-content:center;text-align:center;padding:8px 10px;font-size:15px;letter-spacing:-.02em;line-height:1.25}}
+</style>
 </head>
 <body>
-<header class="top"><div class="wrap">
-  <a class="brand" href="/"><img src="/logo.png" alt="" width="34" height="34"><span>Esnaf<b>Pilot</b></span></a>
-  <nav><a href="#ozellikler">Özellikler</a><a href="#fiyatlar">Fiyatlar</a><a href="#sss">SSS</a><a href="/blog/">Blog</a><a href="mailto:destek@esnafpilot.com">İletişim</a><span class="langsw" role="group" aria-label="Language"><span aria-current="true">TR</span><a href="/en/" hreflang="en" lang="en" title="English">EN</a></span></nav>
-</div></header>
-<main><div class="wrap">
+<header class="band"><div class="in">
+<a class="brand" href="/"><i><img src="/logo.png" alt="" width="28" height="28"></i>EsnafPilot</a>
+<nav class="main" aria-label="Ana menü"><a href="#ozellikler">Nasıl çalışır</a><a href="#ai">Yapay zekâ</a><a href="#fiyatlar">Fiyatlar</a><a href="/blog/">Blog</a><a href="#sss">Sorular</a></nav>
+<div class="lang" role="group" aria-label="Dil"><span aria-current="true">TR</span><a href="/en/" hreflang="en" lang="en">EN</a></div>
+<a class="get" href="#indir">İndir</a></div></header>
+<main>
+<section class="hero band"><div class="in">
+<div class="txt"><h1>İşletmeni cebinden yönet</h1>
+<p>Gelir, gider, ürün ve müşteri takibi tek uygulamada. Ürün açıklamanı ve görselini de yapay zekâ hazırlasın.</p>
+<div class="stores"><a class="st" href="https://play.google.com/store/apps/details?id=com.esnafpilot.app" rel="noopener">Google Play’den indir</a><a class="st b" href="https://apps.apple.com/tr/app/esnafpilot/id6838620182" rel="noopener">App Store’dan indir</a></div>
+<small>Ücretsiz başla. Temel özellikler her zaman ücretsiz.</small></div>
+<div class="scene" role="img" aria-label="Kepengi açılan bir dükkân ve önünde EsnafPilot anasayfasını gösteren telefon">
+<svg viewBox="0 0 680 600" aria-hidden="true"><defs><clipPath id="op"><path d="M58 214H622V540H58z"/></clipPath></defs>
+<path d="M20 60H660V600H20z" fill="#7A73F5"/><path d="M20 60H660V84H20z" fill="#9691FA"/><path d="M600 84H660V600H600z" fill="#6860EC"/>
+<rect x="58" y="96" width="564" height="72" rx="10" fill="#1E1A78"/><text x="340" y="146" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="40" fill="#fff" letter-spacing="-1">Senin dükkânın</text>
+<g clip-path="url(#op)"><path d="M58 214H622V600H58z" fill="#FFC93C"/><path d="M58 214H622V262H58z" fill="#E9AE1C"/><path d="M340 214L560 540H120z" fill="#FFDB7A"/>
+<g id="sun"><path d="M338 214h4v52h-4z" fill="#1E1A78"/><path d="M340 258c26 0 40 16 44 34h-88c4-18 18-34 44-34z" fill="#4F46E5"/><circle cx="340" cy="294" r="11" fill="#fff"/></g>
+<path d="M76 344H290V354H76zM76 430H290V440H76z" fill="#9A5B12"/>
+<g><rect x="90" y="296" width="34" height="48" rx="6" fill="#4F46E5"/><rect x="90" y="310" width="34" height="14" fill="#fff"/><rect x="130" y="284" width="28" height="60" rx="8" fill="#E5484D"/><rect x="137" y="274" width="14" height="14" rx="3" fill="#fff"/><rect x="166" y="304" width="46" height="40" rx="4" fill="#fff"/><path d="M186 304h7v40h-7zM166 320h46v7h-46z" fill="#4F46E5"/><path d="M224 312h40l-5 32h-30z" fill="#1E1A78"/><path d="M233 312c0-18 22-18 22 0" fill="none" stroke="#1E1A78" stroke-width="5"/></g>
+<g><rect x="88" y="388" width="62" height="42" rx="5" fill="#E5484D"/><rect x="94" y="396" width="50" height="12" rx="3" fill="#fff"/><circle cx="180" cy="410" r="20" fill="#4F46E5"/><circle cx="174" cy="403" r="6" fill="#A9A4FF"/><rect x="210" y="380" width="26" height="50" rx="6" fill="#fff"/><rect x="242" y="392" width="26" height="38" rx="6" fill="#1E1A78"/></g>
+<path d="M58 496H622V600H58z" fill="#9A5B12"/><path d="M58 486H622V504H58z" fill="#6F3F08"/>
+<g><rect x="300" y="430" width="92" height="56" rx="8" fill="#1E1A78"/><rect x="312" y="404" width="54" height="32" rx="6" fill="#2E27A6"/><rect x="318" y="410" width="42" height="18" rx="3" fill="#8CF0C5"/><g fill="#A9A4FF"><rect x="310" y="444" width="16" height="11" rx="2"/><rect x="332" y="444" width="16" height="11" rx="2"/><rect x="354" y="444" width="16" height="11" rx="2"/><rect x="310" y="462" width="16" height="11" rx="2"/><rect x="332" y="462" width="16" height="11" rx="2"/><rect x="354" y="462" width="16" height="11" rx="2"/></g></g>
+<g id="shut"><path d="M58 214H622V540H58z" fill="#D9DCEC"/><path d="M58 232H622V236H58z" fill="#B7BCD6"/><path d="M58 252H622V256H58z" fill="#B7BCD6"/><path d="M58 272H622V276H58z" fill="#B7BCD6"/><path d="M58 292H622V296H58z" fill="#B7BCD6"/><path d="M58 312H622V316H58z" fill="#B7BCD6"/><path d="M58 332H622V336H58z" fill="#B7BCD6"/><path d="M58 352H622V356H58z" fill="#B7BCD6"/><path d="M58 372H622V376H58z" fill="#B7BCD6"/><path d="M58 392H622V396H58z" fill="#B7BCD6"/><path d="M58 412H622V416H58z" fill="#B7BCD6"/><path d="M58 432H622V436H58z" fill="#B7BCD6"/><path d="M58 452H622V456H58z" fill="#B7BCD6"/><path d="M58 472H622V476H58z" fill="#B7BCD6"/><path d="M58 492H622V496H58z" fill="#B7BCD6"/><path d="M58 512H622V516H58z" fill="#B7BCD6"/><path d="M58 522H622V540H58z" fill="#8E95B5"/><rect x="306" y="526" width="68" height="8" rx="4" fill="#1E1A78"/></g></g>
+<path d="M40 168h60v58a30 30 0 0 1-60 0z" fill="#E5484D"/><path d="M100 168h60v58a30 30 0 0 1-60 0z" fill="#fff"/><path d="M160 168h60v58a30 30 0 0 1-60 0z" fill="#E5484D"/><path d="M220 168h60v58a30 30 0 0 1-60 0z" fill="#fff"/><path d="M280 168h60v58a30 30 0 0 1-60 0z" fill="#E5484D"/><path d="M340 168h60v58a30 30 0 0 1-60 0z" fill="#fff"/><path d="M400 168h60v58a30 30 0 0 1-60 0z" fill="#E5484D"/><path d="M460 168h60v58a30 30 0 0 1-60 0z" fill="#fff"/><path d="M520 168h60v58a30 30 0 0 1-60 0z" fill="#E5484D"/><path d="M580 168h60v58a30 30 0 0 1-60 0z" fill="#fff"/><path d="M40 168H640V182H40z" fill="#1E1A78" opacity=".18"/>
+<path d="M20 540H58V600H20zM622 540H660V600H622z" fill="#5A52DC"/>
+<g><path d="M44 546h74l-9 54H53z" fill="#E5484D"/><path d="M44 546h74l-2 12H46z" fill="#B92F3A"/><path d="M81 546C50 530 38 500 42 476c26 8 38 34 39 62 0-40 14-66 40-78 4 36-10 70-38 86z" fill="#2BB673"/></g></svg>
+<div class="ph"><img src="/img/anasayfa.webp" alt="" width="540" height="1072" fetchpriority="high"></div>
+<div class="chip c1">Satış<b class="g">+1.450 ₺</b></div><div class="chip c2">Kapıda kargo<b class="r">−80 ₺</b></div>
+</div></div></section>
 
-<section class="hero">
-  <div>
-    <span class="eyebrow">Yapay zeka destekli iş ortağın</span>
-    <h1>İşletmeni cebinden yönet, <span>satışını yapay zekayla büyüt.</span></h1>
-    <p>EsnafPilot; esnaflar, e-ticaret ve sosyal medya satıcıları için gelir-gider takibi, ürün ve müşteri yönetimi ile yapay zeka destekli ürün içeriği ve görsel üretimini tek uygulamada toplar.</p>
-    <div class="stores">
-      <a class="store gp" href="https://play.google.com/store/apps/details?id=com.esnafpilot.app" rel="noopener"><small>Şimdi indir</small>Google Play</a>
-      <a class="store" href="https://apps.apple.com/tr/app/esnafpilot/id6838620182" rel="noopener"><small>Şimdi indir</small>App Store</a>
-      <a class="store ig" href="https://www.instagram.com/esnafpilotcom/" rel="noopener"><small>Takip et</small>@esnafpilotcom</a>
-    </div>
-  </div>
-  <div class="hero-phones" aria-hidden="true">
-    <div class="phone back"><img src="/img/ai.webp" alt="" width="540" height="1072"></div>
-    <div class="phone front"><img src="/img/anasayfa.webp" alt="" width="540" height="1072"></div>
-  </div>
-</section>
+<section class="day band" id="ozellikler"><div class="in">
+<div><h2>Bir günün hesabı, kepenk inmeden hazır</h2><p class="sub">Her satışı ve gideri olduğu an yaz. Akşam sayacak, hatırlayacak bir şey kalmasın. Saate dokun, kasayı izle.</p>
+<div class="hrs" id="hrs"></div></div>
+<div class="till" aria-live="off"><div class="t"><span id="clk">Gün sonu</span><span>Örnek gün</span></div><div class="net" id="net">2.650 ₺</div>
+<div class="bar"><span>Gelir</span><div><i id="bi" style="background:#5EE0AE"></i></div><span id="vi">3.750 ₺</span></div>
+<div class="bar"><span>Gider</span><div><i id="bo" style="background:#FF8FA0;transform:scaleX(.293)"></i></div><span id="vo">1.100 ₺</span></div>
+<p>Raporlar’da bu haftayı, bu ayı, son 3 ayı ya da seçtiğin tarihleri aynı netlikte görürsün.</p></div>
+</div></section>
 
-<section id="ozellikler" class="block">
-  <h2 class="sec">Tek uygulama, işinin tamamı</h2>
-  <p class="lead">Defter, hesap makinesi, Excel ve metin yazarı arasında gidip gelmeye son.</p>
-  <div class="features">
-    <div class="f"><div class="n">Kasa</div><h3>Gelir ve gider</h3><p>Her işlemi saniyeler içinde kaydet, kasanı ve son 30 günün nakit akışını tek ekranda gör.</p></div>
-    <div class="f"><div class="n">Katalog</div><h3>Ürün ve müşteri</h3><p>Ürünlerini fotoğraf, fiyat ve stokla; müşterilerini iletişim bilgileriyle düzenli tut.</p></div>
-    <div class="f"><div class="n">AI metin</div><h3>Satış metinleri</h3><p>Trendyol, Hepsiburada, Instagram ve reklamlar için ürün açıklaması, SEO ve gönderi metni yaz.</p></div>
-    <div class="f"><div class="n">AI görsel</div><h3>Ürün görselleri</h3><p>Ürün fotoğrafından pazaryerine ve sosyal medyaya hazır profesyonel görseller üret.</p></div>
-    <div class="f wide"><div class="n">Raporlar</div><h3>Kârını net gör</h3><p>Bu hafta, bu ay, son 3 ay ya da istediğin tarih aralığı için gelir, gider ve net kârını grafiklerle takip et; giderlerinin nereye gittiğini dağılım raporunda gör.</p></div>
-  </div>
-</section>
+<section class="ai band" id="ai"><div class="in"><h2>Vitrinini yapay zekâ hazırlasın</h2><p class="sub">Fotoğrafı telefonla çek, ürünü birkaç kelimeyle anlat. Metin ve görsel paylaşmaya hazır gelsin.</p>
+<div class="duo"><div class="box"><h3>Ürün görseli</h3><p>Çizgiyi kaydır: aynı çanta, yeni fotoğraf.</p>
+<div class="ba" id="ba"><div><img src="/img/ornek-canta-sonra.webp" alt="" width="800" height="800" loading="lazy" decoding="async"></div><div class="old"><img src="/img/ornek-canta-once.webp" alt="" width="800" height="800" loading="lazy" decoding="async"></div><div class="ln"></div><span style="left:16px">Önce</span><span style="right:16px">Sonra</span><input id="cmp" type="range" min="0" max="100" value="50" aria-label="Önce ve sonra karşılaştırması"></div>
+<p class="quota">Örnek çizim. Plus’ta ayda 30, Pro’da ayda 60 görsel.</p></div>
+<div class="box"><h3>Satış metni</h3><p>Nerede satıyorsan ona göre yazar.</p>
+<div class="ask"><small>Ürününü anlat</small>El yapımı deri çanta, taba, orta boy, mıknatıslı kilit</div>
+<div class="tabs" id="tabs"></div>
+<div class="ans"><small>Hazırlanan metin</small><p id="ans"></p></div>
+<p class="quota">Örnek metin. Ücretsiz planda 1 deneme, Plus’ta ayda 200, Pro’da ayda 500 metin.</p></div></div></div></section>
 
-<section class="block" aria-labelledby="ekranlar">
-  <h2 class="sec" id="ekranlar">Uygulamadan ekranlar</h2>
-  <p class="lead">Sade, hızlı ve telefonda kullanmak için tasarlandı.</p>
-  <div class="shots">
-    <figure><div class="phone"><img src="/img/anasayfa.webp" alt="Anasayfa ekranı: son 30 günün geliri, gideri, kasa bakiyesi ve nakit akışı" width="540" height="1072" loading="lazy"></div><figcaption>Anasayfa</figcaption></figure>
-    <figure><div class="phone"><img src="/img/ai.webp" alt="AI İçerik Oluştur ekranı: ürün açıklaması, pazaryeri ve sosyal medya metni" width="540" height="1072" loading="lazy"></div><figcaption>AI satış metni</figcaption></figure>
-    <figure><div class="phone"><img src="/img/ai-gorsel.webp" alt="AI Görsel ekranı: görsel türü, platform ve boyut seçimi" width="540" height="1072" loading="lazy"></div><figcaption>AI görsel</figcaption></figure>
-    <figure><div class="phone"><img src="/img/urunler.webp" alt="Ürünler ekranı: fiyat, kategori ve stok bilgisiyle ürün listesi" width="540" height="1072" loading="lazy"></div><figcaption>Ürünler</figcaption></figure>
-    <figure><div class="phone"><img src="/img/musteriler.webp" alt="Müşteriler ekranı: telefon, e-posta ve adres bilgileriyle müşteri kartları" width="540" height="1072" loading="lazy"></div><figcaption>Müşteriler</figcaption></figure>
-    <figure><div class="phone"><img src="/img/premium.webp" alt="Premium Paketler ekranı: Ücretsiz, Plus ve Pro planları" width="540" height="1072" loading="lazy"></div><figcaption>Paketler</figcaption></figure>
-  </div>
-</section>
+<section class="band" id="ekranlar"><div class="in"><div class="sh"><div><h2>İşinin tamamı bu ekranlarda</h2></div><div class="ar"><button id="pv" aria-label="Önceki ekran"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l-7 7 7 7"/></svg></button><button id="nx" aria-label="Sonraki ekran"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4l7 7-7 7"/></svg></button></div></div>
+<div class="rail" id="rail" tabindex="0" aria-label="Uygulama ekranları"><figure><div class="ph"><img src="/img/anasayfa.webp" alt="Anasayfa ekranı" width="540" height="1072" loading="lazy" decoding="async"></div><figcaption>Anasayfa<span>Son 30 günün geliri, gideri ve kasan.</span></figcaption></figure><figure><div class="ph"><img src="/img/urunler.webp" alt="Ürünler ekranı" width="540" height="1072" loading="lazy" decoding="async"></div><figcaption>Ürünler<span>Fotoğraf, fiyat, kategori ve stok.</span></figcaption></figure><figure><div class="ph"><img src="/img/musteriler.webp" alt="Müşteriler ekranı" width="540" height="1072" loading="lazy" decoding="async"></div><figcaption>Müşteriler<span>Telefon, e-posta ve adres bir dokunuşta.</span></figcaption></figure><figure><div class="ph"><img src="/img/ai.webp" alt="AI satış metni ekranı" width="540" height="1072" loading="lazy" decoding="async"></div><figcaption>AI satış metni<span>Pazaryeri, sosyal medya ve reklam için.</span></figcaption></figure><figure><div class="ph"><img src="/img/ai-gorsel.webp" alt="AI görsel ekranı" width="540" height="1072" loading="lazy" decoding="async"></div><figcaption>AI görsel<span>Platformu seç, görselini tarif et.</span></figcaption></figure><figure><div class="ph"><img src="/img/premium.webp" alt="Paketler ekranı" width="540" height="1072" loading="lazy" decoding="async"></div><figcaption>Paketler<span>Planını uygulamadan yönet.</span></figcaption></figure></div></div></section>
 
-<section id="fiyatlar" class="block">
-  <h2 class="sec">Fiyatlar</h2>
-  <p class="lead">Temel işletme özellikleri her planda. Yapay zeka hakların plana göre her ay yenilenir.</p>
-  <div class="plans">
-    <div class="plan">
-      <h3>Ücretsiz</h3>
-      <div class="price">0 ₺</div>
-      <div class="per">her zaman</div>
-      <ul>
-        <li>Gelir-gider, ürün ve müşteri takibi</li>
-        <li>Raporlar ve nakit akışı</li>
-        <li>1 AI metin denemesi</li>
-      </ul>
-    </div>
-    <div class="plan">
-      <h3>Plus</h3>
-      <div class="price">399 ₺<span>/ay</span></div>
-      <div class="per">ya da yıllık 3.990 ₺ <b>2 ay bedava</b></div>
-      <ul>
-        <li>Temel işletme özellikleri</li>
-        <li>Aylık 200 AI metin</li>
-        <li>Aylık 30 AI görsel</li>
-        <li>Öncelikli destek</li>
-      </ul>
-    </div>
-    <div class="plan hot">
-      <span class="tag">En kapsamlı</span>
-      <h3>Pro</h3>
-      <div class="price">699 ₺<span>/ay</span></div>
-      <div class="per">ya da yıllık 6.990 ₺ <b>2 ay bedava</b></div>
-      <ul>
-        <li>Temel işletme özellikleri</li>
-        <li>Aylık 500 AI metin</li>
-        <li>Aylık 60 AI görsel</li>
-        <li>Öncelikli destek</li>
-      </ul>
-    </div>
-  </div>
-  <p class="note">Abonelikler App Store ve Google Play üzerinden satın alınır ve yönetilir. Geçerli fiyat, satın alma anında mağazada gösterilen fiyattır.</p>
-</section>
+<section class="who band"><div class="awn"></div><div class="in"><h2>Satış yapan herkesin cebinde</h2><div class="ppl">
+<div><svg viewBox="0 0 76 76"><path d="M8 34H68V70H8z" fill="#fff"/><path d="M8 12H68V30H8z" fill="#4F46E5"/><path d="M8 30h12v8a6 6 0 0 1-12 0zM32 30h12v8a6 6 0 0 1-12 0zM56 30h12v8a6 6 0 0 1-12 0z" fill="#4F46E5"/><path d="M42 48h16v22H42z" fill="#1E1A78"/><path d="M16 48h18v12H16z" fill="#A9A4FF"/></svg><h3>Mahalle esnafı</h3><p>Kasa, gider ve müşteri kayıtları tek yerde.</p></div>
+<div><svg viewBox="0 0 76 76"><path d="M38 20c0-10 12-8 10 0-1 4-10 4-10 10" fill="none" stroke="#1E1A78" stroke-width="4" stroke-linecap="round"/><path d="M38 28L70 46H6z" fill="#1E1A78"/><path d="M22 42h32l8 28H14z" fill="#4F46E5"/><path d="M38 42h16l8 28H38z" fill="#3B33C4"/></svg><h3>Butikler</h3><p>Ürün, fiyat ve stok bilgisi fotoğrafıyla birlikte.</p></div>
+<div><svg viewBox="0 0 76 76"><path d="M8 26L38 12l30 14v32L38 72 8 58z" fill="#4F46E5"/><path d="M38 40l30-14v32L38 72z" fill="#3B33C4"/><path d="M8 26l30 14 30-14-30-14z" fill="#A9A4FF"/><path d="M22 19l30 14v12l-6-3v-6L16 22z" fill="#fff"/></svg><h3>Pazaryeri satıcıları</h3><p>Trendyol ve Hepsiburada için hazır açıklamalar.</p></div>
+<div><svg viewBox="0 0 76 76"><rect x="18" y="4" width="40" height="68" rx="9" fill="#1E1A78"/><rect x="23" y="12" width="30" height="46" rx="3" fill="#fff"/><path d="M23 40l10-10 9 9 5-5 6 6v18H23z" fill="#4F46E5"/><circle cx="45" cy="21" r="5" fill="#E5484D"/><circle cx="38" cy="65" r="3" fill="#A9A4FF"/></svg><h3>Instagram’dan satanlar</h3><p>Paylaşıma hazır görsel ve gönderi metni.</p></div>
+</div></div></section>
 
-<section id="sss" class="block">
-  <h2 class="sec">Sık sorulan sorular</h2>
-  <div class="faq">
-    <details><summary>EsnafPilot kimler için?</summary><p>Mahalle esnafından butiklere, Trendyol ve Hepsiburada satıcılarından Instagram'dan satış yapanlara kadar; işini telefondan takip etmek ve ürün içeriklerini hızlıca hazırlamak isteyen küçük işletmeler için.</p></details>
-    <details><summary>Uygulamayı nereden indirebilirim?</summary><p>EsnafPilot <a href="https://play.google.com/store/apps/details?id=com.esnafpilot.app" rel="noopener">Google Play</a> ve <a href="https://apps.apple.com/tr/app/esnafpilot/id6838620182" rel="noopener">App Store</a>'da yayında. Android ve iPhone telefonlarda ücretsiz başlayabilirsin.</p></details>
-    <details><summary>Ücretsiz kullanabilir miyim?</summary><p>Evet. Gelir-gider, ürün, müşteri ve rapor özellikleri ücretsiz planda da var. Yapay zeka ile metin ve görsel üretmek için Plus ya da Pro plana geçebilirsin.</p></details>
-    <details><summary>AI hakları nasıl işliyor?</summary><p>Her AI metin ya da görsel üretimi planındaki aylık haktan bir düşer. Hakların her ay plana göre yenilenir.</p></details>
-    <details><summary>Aboneliğimi nasıl iptal ederim?</summary><p>Aboneliğini istediğin zaman App Store ya da Google Play abonelik ayarlarından iptal edebilirsin. İptal ettiğinde ödediğin dönemin sonuna kadar kullanmaya devam edersin.</p></details>
-    <details><summary>Verilerim güvende mi?</summary><p>Kayıtların hesabına bağlı tutulur ve yalnızca sen erişebilirsin. Hesabını ve verilerini dilediğin zaman uygulama içinden silebilirsin. Ayrıntılar için <a href="/gizlilik">Gizlilik Politikası</a>'na göz atabilirsin.</p></details>
-    <details><summary>Hangi cihazlarda çalışıyor?</summary><p>iPhone ve Android telefonlarda. Web sürümü de planlarımız arasında.</p></details>
-  </div>
-</section>
+<section class="band" id="fiyatlar"><div class="in"><h2>Ücretsiz başla, büyüdükçe seç</h2><p class="sub">Temel işletme özellikleri her planda var. Yapay zekâ hakların her ay yenilenir.</p>
+<div class="sw" id="sw"><button aria-pressed="true" data-y="0">Aylık</button><button aria-pressed="false" data-y="1">Yıllık, 2 ay bedava</button></div>
+<div class="plans"><div class="plan"><h3>Ücretsiz</h3><div class="pr" data-m="0 ₺" data-yr="0 ₺" data-m2="her zaman" data-y2="her zaman">0 ₺</div><div class="pe">her zaman</div><ul><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l5 5L17 5"/></svg>Gelir-gider, ürün ve müşteri takibi</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l5 5L17 5"/></svg>Raporlar ve nakit akışı</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l5 5L17 5"/></svg>1 AI metin denemesi</li></ul></div><div class="plan"><h3>Plus</h3><div class="pr" data-m="399 ₺" data-yr="3.990 ₺" data-m2="her ay" data-y2="her yıl, 2 ay bedava">399 ₺</div><div class="pe">her ay</div><ul><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l5 5L17 5"/></svg>Temel işletme özellikleri</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l5 5L17 5"/></svg>Ayda 200 AI metin</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l5 5L17 5"/></svg>Ayda 30 AI görsel</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l5 5L17 5"/></svg>Öncelikli destek</li></ul></div><div class="plan pro"><h3>Pro</h3><div class="pr" data-m="699 ₺" data-yr="6.990 ₺" data-m2="her ay" data-y2="her yıl, 2 ay bedava">699 ₺</div><div class="pe">her ay</div><ul><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l5 5L17 5"/></svg>Temel işletme özellikleri</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l5 5L17 5"/></svg>Ayda 500 AI metin</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l5 5L17 5"/></svg>Ayda 60 AI görsel</li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l5 5L17 5"/></svg>Öncelikli destek</li></ul></div></div>
+<p class="note">Abonelikler App Store ve Google Play üzerinden satın alınır ve yönetilir. Geçerli fiyat, satın alma anında mağazada gösterilen fiyattır.</p></div></section>
 
-<section class="cta">
-  <h2>EsnafPilot Google Play ve App Store'da yayında</h2>
-  <p>Kamerayla QR kodu okut ya da butona dokun, hemen ücretsiz başla.</p>
-  <div class="qr-pair">
-    <figure><img class="qr" src="/img/google-play-qr.svg" alt="Google Play'de EsnafPilot sayfasını açan QR kod" width="160" height="160"><figcaption>Google Play</figcaption></figure>
-    <figure><img class="qr" src="/img/app-store-qr.svg" alt="App Store'da EsnafPilot sayfasını açan QR kod" width="160" height="160"><figcaption>App Store</figcaption></figure>
-  </div>
-  <div class="cta-row">
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.esnafpilot.app" rel="noopener">Google Play'den indir</a>
-    <a class="btn" href="https://apps.apple.com/tr/app/esnafpilot/id6838620182" rel="noopener">App Store'dan indir</a>
-    <a class="btn ghost" href="https://www.instagram.com/esnafpilotcom/" rel="noopener">Instagram'da takip et</a>
-  </div>
-</section>
+<section class="band" style="padding-top:0"><div class="in"><h2>Esnafın hesap defteri: blog</h2><div class="posts">
+<a href="/blog/urun-fiyati-nasil-belirlenir"><div class="cv"><img src="/img/blog-fiyat.webp" alt="" width="640" height="800" loading="lazy"></div>Ürün fiyatı nasıl belirlenir?</a>
+<a href="/blog/3-al-2-ode-kampanya-kar-hesabi"><div class="cv"><img src="/img/blog-3-al-2-ode.webp" alt="" width="640" height="800" loading="lazy"></div>3 al 2 öde mi, %20 indirim mi?</a>
+<a href="/blog/gun-sonu-kasa-sayimi-nasil-yapilir"><div class="cv"><img src="/img/blog-gun-sonu.webp" alt="" width="640" height="800" loading="lazy"></div>Gün sonu kasa sayımı nasıl yapılır?</a></div>
+<a class="more" href="/blog/">Tüm yazıları oku</a></div></section>
 
-</div></main>
-<footer><div class="wrap">
-  <span>© 2026 EsnafPilot</span>
-  <nav><a href="/blog/">Blog</a><a href="/gizlilik">Gizlilik Politikası</a><a href="/kosullar">Kullanım Koşulları</a><a href="/hesap-sil">Hesap Silme</a><a href="https://www.instagram.com/esnafpilotcom/" rel="noopener">Instagram</a><a href="mailto:destek@esnafpilot.com">destek@esnafpilot.com</a></nav>
-</div></footer>
+<section class="faq band" id="sss"><div class="in"><h2>Sık sorulan sorular</h2><div><details><summary>EsnafPilot kimler için?</summary><p>Mahalle esnafından butiklere, Trendyol ve Hepsiburada satıcılarından Instagram'dan satış yapanlara kadar; işini telefondan takip etmek ve ürün içeriklerini hızlıca hazırlamak isteyen küçük işletmeler için.</p></details>
+<details><summary>Uygulamayı nereden indirebilirim?</summary><p>EsnafPilot <a href="https://play.google.com/store/apps/details?id=com.esnafpilot.app" rel="noopener">Google Play</a> ve <a href="https://apps.apple.com/tr/app/esnafpilot/id6838620182" rel="noopener">App Store</a>'da yayında. Android ve iPhone telefonlarda ücretsiz başlayabilirsin.</p></details>
+<details><summary>Ücretsiz kullanabilir miyim?</summary><p>Evet. Gelir-gider, ürün, müşteri ve rapor özellikleri ücretsiz planda da var. Yapay zekâ ile metin ve görsel üretmek için Plus ya da Pro plana geçebilirsin.</p></details>
+<details><summary>AI hakları nasıl işliyor?</summary><p>Her AI metin ya da görsel üretimi planındaki aylık haktan bir düşer. Hakların her ay plana göre yenilenir.</p></details>
+<details><summary>Aboneliğimi nasıl iptal ederim?</summary><p>Aboneliğini istediğin zaman App Store ya da Google Play abonelik ayarlarından iptal edebilirsin. İptal ettiğinde ödediğin dönemin sonuna kadar kullanmaya devam edersin.</p></details>
+<details><summary>Verilerim güvende mi?</summary><p>Kayıtların hesabına bağlı tutulur ve yalnızca sen erişebilirsin. Hesabını ve verilerini dilediğin zaman uygulama içinden silebilirsin. Ayrıntılar için <a href="/gizlilik">Gizlilik Politikası</a>'na göz atabilirsin.</p></details>
+<details><summary>Hangi cihazlarda çalışıyor?</summary><p>iPhone ve Android telefonlarda. Web sürümü de planlarımız arasında.</p></details></div></div></section>
+
+<section class="end band" id="indir"><div class="in"><div><h2>Bugünün ilk satışını yaz</h2><p class="sub">QR kodu kameranla okut ya da mağazanı seç. Android ve iPhone’da ücretsiz başla.</p>
+<div class="stores"><a class="st" href="https://play.google.com/store/apps/details?id=com.esnafpilot.app" rel="noopener">Google Play’den indir</a><a class="st b" href="https://apps.apple.com/tr/app/esnafpilot/id6838620182" rel="noopener">App Store’dan indir</a></div></div>
+<div class="qrs"><figure><img src="/img/google-play-qr.svg" alt="Google Play QR kodu" width="176" height="176" loading="lazy">Google Play</figure><figure><img src="/img/app-store-qr.svg" alt="App Store QR kodu" width="176" height="176" loading="lazy">App Store</figure></div></div></section>
+</main>
+<footer class="band"><div class="in"><span>© 2026 EsnafPilot</span><a href="/blog/">Blog</a><a href="/gizlilik">Gizlilik Politikası</a><a href="/kosullar">Kullanım Koşulları</a><a href="/hesap-sil">Hesap Silme</a><a href="https://www.instagram.com/esnafpilotcom/" rel="noopener">Instagram</a><a href="mailto:destek@esnafpilot.com">destek@esnafpilot.com</a></div></footer>
+<script>{
+const $=s=>document.querySelector(s),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,tl=n=>Math.round(n).toLocaleString('tr-TR')+' ₺';
+// gün hesabı
+const D=[['09:10','Sabah satışları',1450],['11:20','Toptancıya nakit',-600],['14:05','Kapıda kargo',-80],['16:40','Öğleden sonra satışları',2300],['18:30','Elektrik faturası',-420]];
+$('#hrs').innerHTML=D.map((d,i)=>`<button type="button" data-i="${i}"><time>${d[0]}</time><span>${d[1]}</span><b class="${d[2]>0?'pos':'neg'}">${d[2]>0?'+':'−'}${tl(Math.abs(d[2]))}</b></button>`).join('');
+const B=[...document.querySelectorAll('#hrs button')];let cur=2650,raf,tm;
+function show(i){let a=0,b=0;D.forEach((d,j)=>{if(j<=i)d[2]>0?a+=d[2]:b-=d[2]});B.forEach((x,j)=>{x.classList.toggle('on',j<=i);x.classList.toggle('now',j==i)});
+$('#clk').textContent=i==D.length-1?'Gün sonu, kalan':'Saat '+D[i][0]+', kalan';$('#vi').textContent=tl(a);$('#vo').textContent=tl(b);$('#bi').style.transform=`scaleX(${a/3750})`;$('#bo').style.transform=`scaleX(${b/3750})`;
+const s=cur,e=a-b,t0=performance.now();cancelAnimationFrame(raf);const f=t=>{const k=calm?1:Math.min(1,(t-t0)/550),q=1-(1-k)**3;cur=s+(e-s)*q;$('#net').textContent=tl(cur);if(k<1)raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)}
+B.forEach((b,i)=>b.onclick=()=>{clearTimeout(tm);show(i)});show(4);
+// metin
+const M={'Pazaryeri':'El Yapımı Deri Çanta, Taba, Orta Boy\n\nGünlük kullanım için tasarlanan el yapımı deri çanta. Orta boy iç hacmi telefon, cüzdan ve ajandanı rahatça taşır. Mıknatıslı kilidi tek elle açılır. Taba rengi her kombine uyar.','Instagram':'Her gün elin ona gidecek.\n\nEl yapımı, taba rengi, tam kararında bir boy. Mıknatıslı kilidiyle açması da kapaması da kolay.\n\nSipariş için mesaj at.\n#elyapımı #dericanta #taba','Reklam':'Bir çanta, her kombin.\n\nEl yapımı deri, taba rengi, mıknatıslı kilit. Yeni çantanı bugün seç.'};
+let ty;function write(k,go){[...$('#tabs').children].forEach(b=>b.setAttribute('aria-pressed',b.textContent==k));clearInterval(ty);const p=$('#ans'),s=M[k];if(!go||calm){p.textContent=s;return}let n=0;ty=setInterval(()=>{n+=2;p.textContent=s.slice(0,n);if(n>=s.length)clearInterval(ty)},18)}
+Object.keys(M).forEach(k=>{const b=document.createElement('button');b.type='button';b.textContent=k;b.onclick=()=>write(k,1);$('#tabs').append(b)});write('Pazaryeri');
+// önce sonra
+const c=$('#cmp'),set=v=>{c.value=v;$('#ba').style.setProperty('--x',v+'%')};let tch=0;c.oninput=()=>{tch=1;set(c.value)};
+// ilk görünüşte oynat
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting||calm)return;io.unobserve(e.target);
+if(e.target.id=='hrs'){let i=0;const st=()=>{show(i);if(++i<D.length)tm=setTimeout(st,950)};st()}
+else if(e.target.id=='ans')write('Pazaryeri',1);
+else{const t0=performance.now(),f=t=>{if(tch)return;const k=Math.min(1,(t-t0)/2600);set(50+Math.sin(k*Math.PI*2)*38);if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}}),{threshold:.6});['#hrs','#ans','#ba'].forEach(s=>io.observe($(s)));
+// ekranlar
+const r=$('#rail'),mv=d=>r.scrollBy({left:d*(r.firstElementChild.offsetWidth+30),behavior:calm?'auto':'smooth'});$('#pv').onclick=()=>mv(-1);$('#nx').onclick=()=>mv(1);r.onkeydown=e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();mv(e.key=='ArrowRight'?1:-1)}};
+// fiyat
+$('#sw').onclick=e=>{const b=e.target.closest('button');if(!b)return;[...$('#sw').children].forEach(x=>x.setAttribute('aria-pressed',x==b));document.querySelectorAll('[data-m]').forEach(p=>{const y=b.dataset.y=='1';p.textContent=y?p.dataset.yr:p.dataset.m;p.nextElementSibling.textContent=y?p.dataset.y2:p.dataset.m2})};
+}</script>
 </body>
 </html>

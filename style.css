@@ -1,8 +1,9 @@
-
-:root{--bg:#F7F8FC;--surface:#FFFFFF;--line:#E3E5F0;--fg:#1E293B;--muted:#64748B;--ink:#0F172A;--accent:#4F46E5;--accent-2:#3B82F6;--accent-soft:#EEF0FF;--frame:#0F172A;--ok:#10B981;
+@font-face{font-family:Manrope;font-weight:200 800;font-display:swap;src:url(/fonts/manrope-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Manrope;font-weight:200 800;font-display:swap;src:url(/fonts/manrope-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C4}
+:root{--bg:#FFFFFF;--surface:#FFFFFF;--line:#DDE0EE;--fg:#1E293B;--muted:#64748B;--ink:#0F172A;--accent:#4F46E5;--accent-2:#3B82F6;--accent-soft:#ECEBFD;--frame:#0F172A;--ok:#10B981;
 --f:"Manrope","Segoe UI",system-ui,-apple-system,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11131C;--surface:#191C29;--line:#2B2F44;--fg:#E5E8F3;--muted:#99A0BB;--ink:#F3F4FA;--accent:#8B85FF;--accent-2:#6EA8FF;--accent-soft:#24234A;--frame:#2B2F44;--ok:#34D399;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#11131C;--surface:#191C29;--line:#2B2F44;--fg:#E5E8F3;--muted:#99A0BB;--ink:#F3F4FA;--accent:#8B85FF;--accent-2:#6EA8FF;--accent-soft:#24234A;--frame:#2B2F44;--ok:#34D399;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0D0F1F;--surface:#171A30;--line:#2A2E4C;--fg:#E5E8F3;--muted:#99A0BB;--ink:#F3F4FA;--accent:#8B85FF;--accent-2:#6EA8FF;--accent-soft:#24234A;--frame:#2B2F44;--ok:#34D399;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0D0F1F;--surface:#171A30;--line:#2A2E4C;--fg:#E5E8F3;--muted:#99A0BB;--ink:#F3F4FA;--accent:#8B85FF;--accent-2:#6EA8FF;--accent-soft:#24234A;--frame:#2B2F44;--ok:#34D399;color-scheme:dark}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--f);font-size:16px;line-height:1.65}
@@ -145,3 +146,33 @@ a.store{text-decoration:none}
 .langsw a{color:var(--muted);text-decoration:none}
 .langsw a:hover{color:var(--accent);background:var(--accent-soft)}
 .langsw [aria-current]{background:var(--accent);color:#fff}
+
+/* yeni görünüm: ana sayfayla ortak başlık ve alt bilgi */
+body{font-weight:500}
+.top{background:#4F46E5;border:0;color:#fff}
+.top .wrap,footer .wrap{max-width:1240px;align-items:center}
+.top .wrap{min-height:72px}
+.top .brand,.top .brand b{color:#fff}
+.top .brand{font-size:21px;letter-spacing:-.03em}
+.top .brand img{width:38px;height:38px;background:#fff;border-radius:11px;padding:5px}
+.top nav{align-items:center;gap:22px;font-size:15px;font-weight:700}
+.top nav a,.top nav a:hover,.top nav a[aria-current]{color:#fff}
+.top nav>a{padding-block:8px;border-bottom:3px solid transparent}
+.top nav>a:hover{border-color:#8F89F2}.top nav>a[aria-current]{border-color:#FFC93C}
+.top a:focus-visible,footer a:focus-visible{outline-color:#FFC93C}
+.top .langsw{border:0;background:#2E27A6;font-size:14px;font-weight:800;letter-spacing:0}
+.top .langsw>*{padding:9px 13px;border-radius:999px}
+.top .langsw a:hover{background:#4338CA}
+.top .langsw [aria-current]{background:#fff;color:#2E27A6}
+@media (max-width:640px){.top .wrap{gap:4px 16px}.top nav{gap:6px 16px;font-size:14px;width:100%;flex-wrap:wrap}.top nav .langsw{margin-left:auto}}
+footer{border:0;background:#2E27A6;color:#fff;font-size:15px;padding-block:26px}
+footer a{color:#fff;text-decoration:none}footer a:hover{text-decoration:underline}
+footer span{font-weight:800}
+.blog-head h1,.doc h1{font-weight:800;letter-spacing:-.035em}
+.blog-head h1{font-size:clamp(36px,5.4vw,62px);line-height:1.02}
+.eyebrow,.ctag{text-transform:none;letter-spacing:0;font-size:14px}
+.card,.doc,.more{border-radius:24px}
+.cta{background:#4F46E5;border-radius:28px}
+.cta h2{font-size:clamp(26px,3.6vw,42px);line-height:1.08;letter-spacing:-.035em;font-weight:800}
+.card img{transition:transform .4s}.card:hover img{transform:scale(1.03)}
+@media (prefers-reduced-motion:reduce){.card,.card img{transition:none}html{scroll-behavior:auto}}
