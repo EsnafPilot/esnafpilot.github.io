@@ -6,6 +6,7 @@
 <title>Şifre Yenileme · EsnafPilot</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-UlaMn58FSXmG3PBlkZxDOOQyHpiqd6vPTqPsABwK52s='; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src https://enxrwgyrqcwgajfcfuxk.supabase.co; form-action 'none'; base-uri 'none'">
 <meta name="theme-color" content="#4F46E5">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -106,9 +107,11 @@ form .btn{width:100%;margin-top:22px}
   <span>© 2026 EsnafPilot</span>
   <nav><a href="/blog/">Blog</a><a href="/gizlilik">Gizlilik Politikası</a><a href="/kosullar">Kullanım Koşulları</a><a href="/hesap-sil">Hesap Silme</a><a href="https://www.instagram.com/esnafpilotcom/" rel="noopener">Instagram</a><a href="mailto:destek@esnafpilot.com">destek@esnafpilot.com</a></nav>
 </div></footer>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="/js/supabase-2.45.4.js"></script>
 <script>
 (function () {
+  // Başka bir sitenin içine gömülmüşse çalışma (tıklama tuzağı).
+  if (window.top !== window.self) { document.body.textContent = ''; return; }
   // Açık (publishable) anahtar: tarayıcıda kullanılmak üzere tasarlanmıştır, gizli değildir.
   var SUPABASE_URL = 'https://enxrwgyrqcwgajfcfuxk.supabase.co';
   var SUPABASE_KEY = 'sb_publishable_PiiaUFuzk8GJgWnlBtvR-w_wI97naqe';
@@ -211,7 +214,7 @@ form .btn{width:100%;margin-top:22px}
         return;
       }
       p1.value = ''; p2.value = '';
-      client.auth.signOut({ scope: 'local' }).catch(function () {});
+      client.auth.signOut({ scope: 'global' }).catch(function () {});
       show('s-ok');
     }).catch(function () {
       fail('Bağlantı hatası. İnternetini kontrol edip tekrar dene.');
